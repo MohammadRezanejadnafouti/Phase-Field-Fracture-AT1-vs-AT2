@@ -1,0 +1,48 @@
+
+step =     1, u_top = 1.000000e-05, load = 1.384399e-03, min(d) = 0.000000e+00, max(d) = 0.000000e+00, min(d-d_old) = 0.000000e+00, max(H) = 8.077000e-15, eta/tau = 1.000000e-01, step_time = 0.07 s
+step =    50, u_top = 5.000000e-04, load = 6.921996e-02, min(d) = 0.000000e+00, max(d) = 0.000000e+00, min(d-d_old) = 0.000000e+00, max(H) = 3.471010e-03, eta/tau = 1.000000e-01, step_time = 0.03 s
+step =   100, u_top = 1.000000e-03, load = 1.384399e-01, min(d) = 0.000000e+00, max(d) = 0.000000e+00, min(d-d_old) = 0.000000e+00, max(H) = 1.416884e-02, eta/tau = 1.000000e-01, step_time = 0.03 s
+step =   150, u_top = 1.500000e-03, load = 2.076599e-01, min(d) = 0.000000e+00, max(d) = 0.000000e+00, min(d-d_old) = 0.000000e+00, max(H) = 3.209492e-02, eta/tau = 1.000000e-01, step_time = 0.03 s
+step =   200, u_top = 2.000000e-03, load = 2.768798e-01, min(d) = 0.000000e+00, max(d) = 0.000000e+00, min(d-d_old) = 0.000000e+00, max(H) = 5.724926e-02, eta/tau = 1.000000e-01, step_time = 0.03 s
+step =   250, u_top = 2.500000e-03, load = 3.460998e-01, min(d) = 0.000000e+00, max(d) = 0.000000e+00, min(d-d_old) = 0.000000e+00, max(H) = 8.963187e-02, eta/tau = 1.000000e-01, step_time = 0.03 s
+step =   300, u_top = 3.000000e-03, load = 4.153183e-01, min(d) = 0.000000e+00, max(d) = 3.456788e-03, min(d-d_old) = 0.000000e+00, max(H) = 1.295878e-01, eta/tau = 1.000000e-01, step_time = 0.03 s
+step =   350, u_top = 3.500000e-03, load = 4.845292e-01, min(d) = 0.000000e+00, max(d) = 1.084514e-02, min(d-d_old) = 0.000000e+00, max(H) = 1.783981e-01, eta/tau = 1.000000e-01, step_time = 0.03 s
+step =   400, u_top = 4.000000e-03, load = 5.537222e-01, min(d) = 0.000000e+00, max(d) = 2.449225e-02, min(d-d_old) = 0.000000e+00, max(H) = 2.385316e-01, eta/tau = 1.000000e-01, step_time = 0.03 s
+step =   450, u_top = 4.500000e-03, load = 6.228732e-01, min(d) = 0.000000e+00, max(d) = 4.688639e-02, min(d-d_old) = 0.000000e+00, max(H) = 3.148407e-01, eta/tau = 1.000000e-01, step_time = 0.03 s
+step =   500, u_top = 5.000000e-03, load = 6.919249e-01, min(d) = 0.000000e+00, max(d) = 8.381010e-02, min(d-d_old) = 0.000000e+00, max(H) = 4.182138e-01, eta/tau = 1.000000e-01, step_time = 0.03 s
+step =   550, u_top = 5.050000e-03, load = 6.988142e-01, min(d) = 0.000000e+00, max(d) = 8.994507e-02, min(d-d_old) = 0.000000e+00, max(H) = 4.343187e-01, eta/tau = 1.000000e+00, step_time = 0.03 s
+step =   600, u_top = 5.100000e-03, load = 7.057055e-01, min(d) = 0.000000e+00, max(d) = 9.527890e-02, min(d-d_old) = 0.000000e+00, max(H) = 4.478879e-01, eta/tau = 1.000000e+00, step_time = 0.03 s
+step =   650, u_top = 5.150000e-03, load = 7.125933e-01, min(d) = 0.000000e+00, max(d) = 1.009637e-01, min(d-d_old) = 0.000000e+00, max(H) = 4.622130e-01, eta/tau = 1.000000e+00, step_time = 0.03 s
+step =   700, u_top = 5.200000e-03, load = 7.194788e-01, min(d) = 0.000000e+00, max(d) = 1.068753e-01, min(d-d_old) = 0.000000e+00, max(H) = 4.771318e-01, eta/tau = 1.000000e+00, step_time = 0.03 s
+step =   750, u_top = 5.250000e-03, load = 7.263624e-01, min(d) = 0.000000e+00, max(d) = 1.129625e-01, min(d-d_old) = 0.000000e+00, max(H) = 4.926243e-01, eta/tau = 1.000000e+00, step_time = 0.03 s
+step =   800, u_top = 5.300000e-03, load = 7.332425e-01, min(d) = 0.000000e+00, max(d) = 1.193966e-01, min(d-d_old) = 0.000000e+00, max(H) = 5.089077e-01, eta/tau = 1.000000e+00, step_time = 0.03 s
+step =   850, u_top = 5.350000e-03, load = 7.401183e-01, min(d) = 0.000000e+00, max(d) = 1.263609e-01, min(d-d_old) = 0.000000e+00, max(H) = 5.262660e-01, eta/tau = 1.000000e+00, step_time = 0.03 s
+step =   900, u_top = 5.400000e-03, load = 7.469893e-01, min(d) = 0.000000e+00, max(d) = 1.337356e-01, min(d-d_old) = 0.000000e+00, max(H) = 5.447062e-01, eta/tau = 1.000000e+00, step_time = 0.03 s
+step =   950, u_top = 5.450000e-03, load = 7.538525e-01, min(d) = 0.000000e+00, max(d) = 1.417850e-01, min(d-d_old) = 0.000000e+00, max(H) = 5.646913e-01, eta/tau = 1.000000e+00, step_time = 0.03 s
+step =  1000, u_top = 5.500000e-03, load = 7.607113e-01, min(d) = 0.000000e+00, max(d) = 1.501944e-01, min(d-d_old) = 0.000000e+00, max(H) = 5.858525e-01, eta/tau = 1.000000e+00, step_time = 0.03 s
+step =  1050, u_top = 5.550000e-03, load = 7.675621e-01, min(d) = 0.000000e+00, max(d) = 1.592874e-01, min(d-d_old) = 0.000000e+00, max(H) = 6.087868e-01, eta/tau = 1.000000e+00, step_time = 0.04 s
+step =  1100, u_top = 5.600000e-03, load = 7.744063e-01, min(d) = 0.000000e+00, max(d) = 1.689252e-01, min(d-d_old) = 0.000000e+00, max(H) = 6.334257e-01, eta/tau = 1.000000e+00, step_time = 0.03 s
+step =  1150, u_top = 5.650000e-03, load = 7.812423e-01, min(d) = 0.000000e+00, max(d) = 1.793113e-01, min(d-d_old) = 0.000000e+00, max(H) = 6.600662e-01, eta/tau = 1.000000e+00, step_time = 0.03 s
+step =  1200, u_top = 5.700000e-03, load = 7.880674e-01, min(d) = 0.000000e+00, max(d) = 1.906067e-01, min(d-d_old) = 0.000000e+00, max(H) = 6.895923e-01, eta/tau = 1.000000e+00, step_time = 0.03 s
+step =  1250, u_top = 5.750000e-03, load = 7.948779e-01, min(d) = 0.000000e+00, max(d) = 2.030643e-01, min(d-d_old) = 0.000000e+00, max(H) = 7.233135e-01, eta/tau = 1.000000e+00, step_time = 0.03 s
+step =  1300, u_top = 5.800000e-03, load = 8.016673e-01, min(d) = 0.000000e+00, max(d) = 2.172761e-01, min(d-d_old) = 0.000000e+00, max(H) = 7.623052e-01, eta/tau = 1.000000e+00, step_time = 0.03 s
+step =  1350, u_top = 5.850000e-03, load = 8.084378e-01, min(d) = 0.000000e+00, max(d) = 2.329547e-01, min(d-d_old) = 0.000000e+00, max(H) = 8.066768e-01, eta/tau = 1.000000e+00, step_time = 0.04 s
+step =  1400, u_top = 5.900000e-03, load = 8.151791e-01, min(d) = 0.000000e+00, max(d) = 2.509401e-01, min(d-d_old) = 0.000000e+00, max(H) = 8.585706e-01, eta/tau = 1.000000e+00, step_time = 0.03 s
+step =  1450, u_top = 5.950000e-03, load = 8.218867e-01, min(d) = 0.000000e+00, max(d) = 2.714906e-01, min(d-d_old) = 0.000000e+00, max(H) = 9.208409e-01, eta/tau = 1.000000e+00, step_time = 0.03 s
+step =  1500, u_top = 6.000000e-03, load = 8.285240e-01, min(d) = 0.000000e+00, max(d) = 2.972465e-01, min(d-d_old) = 0.000000e+00, max(H) = 1.002778e+00, eta/tau = 1.000000e+00, step_time = 0.03 s
+step =  1550, u_top = 6.050000e-03, load = 8.350769e-01, min(d) = 0.000000e+00, max(d) = 3.292734e-01, min(d-d_old) = 0.000000e+00, max(H) = 1.112960e+00, eta/tau = 1.000000e+00, step_time = 0.03 s
+step =  1600, u_top = 6.100000e-03, load = 8.414388e-01, min(d) = 0.000000e+00, max(d) = 3.752300e-01, min(d-d_old) = 0.000000e+00, max(H) = 1.289521e+00, eta/tau = 1.000000e+00, step_time = 0.04 s
+step =  1650, u_top = 6.150000e-03, load = 8.467315e-01, min(d) = 0.000000e+00, max(d) = 4.929841e-01, min(d-d_old) = 0.000000e+00, max(H) = 1.881003e+00, eta/tau = 1.000000e+00, step_time = 0.04 s
+step =  1700, u_top = 6.200000e-03, load = 8.006492e-01, min(d) = 0.000000e+00, max(d) = 9.990454e-01, min(d-d_old) = 0.000000e+00, max(H) = 2.762168e+02, eta/tau = 1.000000e+00, step_time = 0.06 s
+step =  1750, u_top = 6.250000e-03, load = 7.232456e-01, min(d) = 0.000000e+00, max(d) = 1.000000e+00, min(d-d_old) = 0.000000e+00, max(H) = 6.851916e+02, eta/tau = 1.000000e+00, step_time = 0.07 s
+step =  1800, u_top = 6.300000e-03, load = 6.398354e-01, min(d) = 0.000000e+00, max(d) = 1.000000e+00, min(d-d_old) = 0.000000e+00, max(H) = 1.044302e+03, eta/tau = 1.000000e+00, step_time = 0.07 s
+step =  1850, u_top = 6.350000e-03, load = 5.517219e-01, min(d) = 0.000000e+00, max(d) = 1.000000e+00, min(d-d_old) = 0.000000e+00, max(H) = 1.335564e+03, eta/tau = 1.000000e+00, step_time = 0.07 s
+step =  1900, u_top = 6.400000e-03, load = 4.588894e-01, min(d) = 0.000000e+00, max(d) = 1.000000e+00, min(d-d_old) = 0.000000e+00, max(H) = 1.571355e+03, eta/tau = 1.000000e+00, step_time = 0.08 s
+step =  1950, u_top = 6.450000e-03, load = 3.659315e-01, min(d) = 0.000000e+00, max(d) = 1.000000e+00, min(d-d_old) = 0.000000e+00, max(H) = 1.751678e+03, eta/tau = 1.000000e+00, step_time = 0.07 s
+step =  2000, u_top = 6.500000e-03, load = 2.727910e-01, min(d) = 0.000000e+00, max(d) = 1.000000e+00, min(d-d_old) = 0.000000e+00, max(H) = 2.063184e+03, eta/tau = 1.000000e+00, step_time = 0.07 s
+For phase field length scale 0.0075
+and
+Viscosity 1e-06
+Simulation finished.
+Simulation took long = 77.49 seconds
+Simulation took long = 1.29 minutes
