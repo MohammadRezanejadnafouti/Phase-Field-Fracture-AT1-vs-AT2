@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+/AT1/*/Miehe_ell_*/
+/AT2/*/Miehe_ell_*/
